@@ -1,1 +1,2 @@
-Welcome to the TaskManager wiki!
+Привет! 
+Добро пожаловать в TaskManager wiki!
