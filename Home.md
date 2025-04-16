@@ -10,5 +10,8 @@
 ### 3. [Документация к тестирование](https://github.com/YaroslavGit28/TaskManager/wiki/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F-%D0%BA-%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5)
 ### 4. [bug_review](https://github.com/YaroslavGit28/TaskManager/wiki/bug-review)
 ---
+## 5. Как работают функции с С++ и их объяснение
+### [Код DLL(плюсы)](https://github.com/YaroslavGit28/TaskManager/wiki/%D0%9A%D0%BE%D0%B4-DLL(%D0%BF%D0%BB%D1%8E%D1%81%D1%8B))
+---
 ## Как же пользоваться нашим проектом? с этим вопросом можете познакомится ниже
 ### 5. [user_guide](https://github.com/YaroslavGit28/TaskManager/wiki/user-guide)
