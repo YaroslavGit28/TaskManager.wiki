@@ -13,5 +13,8 @@
 ## 5. Как работают функции с С++ и их объяснение
 ### [Код DLL(плюсы)](https://github.com/YaroslavGit28/TaskManager/wiki/%D0%9A%D0%BE%D0%B4-DLL(%D0%BF%D0%BB%D1%8E%D1%81%D1%8B))
 ---
+## 6. Как Python взаимодействует с dll библиотекой и какими функциями пользуется
+### [Код Python](https://github.com/YaroslavGit28/TaskManager/wiki/%D0%9A%D0%BE%D0%B4-Python)
+---
 ## Как же пользоваться нашим проектом? с этим вопросом можете познакомится ниже
 ### 6. [user_guide](https://github.com/YaroslavGit28/TaskManager/wiki/user-guide)
