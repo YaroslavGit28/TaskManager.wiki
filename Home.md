@@ -14,4 +14,4 @@
 ### [Код DLL(плюсы)](https://github.com/YaroslavGit28/TaskManager/wiki/%D0%9A%D0%BE%D0%B4-DLL(%D0%BF%D0%BB%D1%8E%D1%81%D1%8B))
 ---
 ## Как же пользоваться нашим проектом? с этим вопросом можете познакомится ниже
-### 5. [user_guide](https://github.com/YaroslavGit28/TaskManager/wiki/user-guide)
+### 6. [user_guide](https://github.com/YaroslavGit28/TaskManager/wiki/user-guide)
