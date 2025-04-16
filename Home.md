@@ -1,7 +1,8 @@
 # Привет! 
 # Добро пожаловать в TaskManager wiki!
 ## Здесь вы можете ознакомиться для кого данный проект будет интересен
-### 1. [Для кого?](https://github.com/YaroslavGit28/TaskManager/wiki/%D0%94%D0%BB%D1%8F-%D0%BA%D0%BE%D0%B3%D0%BE%3F)
+## 1. [Для кого?](https://github.com/YaroslavGit28/TaskManager/wiki/%D0%94%D0%BB%D1%8F-%D0%BA%D0%BE%D0%B3%D0%BE%3F)
+---
 ## Защитная документация, можете ознакомится с целью и задачами
 ### 2. [Документация проекта](https://github.com/YaroslavGit28/TaskManager/wiki/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B0)
 ## Тестирование
