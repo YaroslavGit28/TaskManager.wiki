@@ -18,3 +18,6 @@
 ---
 ## 7. Как же пользоваться нашим проектом? с этим вопросом можете познакомится ниже
 ###  [user_guide](https://github.com/YaroslavGit28/TaskManager/wiki/user-guide)
+---
+## 8. Презентация по проекту
+###  [Преза](https://docs.google.com/presentation/d/1aOlg4P731LNzjyW1F2DijqvqR9_gZsJcvwqOdnzwC5A/edit?pli=1#slide=id.p1)
